@@ -26,6 +26,28 @@
     .fallback.reading nav a { background: transparent; padding: 6px 0; }
     .fallback .memories-container { margin: auto; }
     .fallback .memories-container h1 { font-size: 1.65rem; }
+    .reading .memories-container { container-type: inline-size; }
+    .reading .memory-block + .memory-block {
+      position: relative;
+      border-top: 0;
+      padding-top: clamp(46px, 9cqi, 60px);
+    }
+    .reading .memory-block:has(+ .memory-block) {
+      padding-bottom: clamp(46px, 9cqi, 60px);
+    }
+    .reading .memory-block + .memory-block::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 100%;
+      width: 96cqi;
+      height: 24px;
+      background:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 24'%3E%3Cpath fill='%23703449' d='M32 1Q34 10 43 12Q34 14 32 23Q30 14 21 12Q30 10 32 1Z'/%3E%3Cpath fill='%23ad7948' d='M12 8l4 4-4 4-4-4zM52 8l4 4-4 4-4-4z'/%3E%3C/svg%3E") center / 64px 24px no-repeat,
+        linear-gradient(90deg, transparent, #ad7948 24%, #ad7948 calc(50% - 34px), transparent calc(50% - 34px), transparent calc(50% + 34px), #ad7948 calc(50% + 34px), #ad7948 76%, transparent) center / 100% 2px no-repeat;
+    }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://kudasova.com/memories/#page", "url": "https://kudasova.com/memories/", "name": "Воспоминания о Валентине Васильевне Кудасовой", "description": "Родные, друзья и коллеги вспоминают Валентину Васильевну Кудасову. Истории о встречах и годах, проведённых вместе.", "inLanguage": "ru", "isPartOf": {"@id": "https://kudasova.com/#site"}, "about": {"@id": "https://kudasova.com/#person"}}]}</script>
   <script defer src="/static/js/main.d1c268e1.js"></script>
